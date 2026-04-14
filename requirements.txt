@@ -1,0 +1,6 @@
+faster-whisper
+langchain
+langchain-ollama
+langchain-openai
+python-dotenv
+streamlit

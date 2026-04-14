@@ -1,0 +1,4 @@
+[server]
+# Set high limits so uploads are effectively unrestricted for this app.
+maxUploadSize = 10240
+maxMessageSize = 10240
